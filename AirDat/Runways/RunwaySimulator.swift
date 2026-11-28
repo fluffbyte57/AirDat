@@ -1,7 +1,7 @@
 import SwiftUI
 
 @Observable
-class AppState{
+class as1{
     var ShowingRWYhdg = true
     ///var ishapticsOn = true
 }
@@ -10,7 +10,7 @@ class AppState{
 
 struct ContentView: View {
     @AppStorage("isTipsOn") var isTipsOn = true
-    @Bindable var appState = AppState()
+    @Bindable var appState = as1()
     
     var body: some View {
         VStack{
@@ -72,7 +72,7 @@ struct rwyHeadings: View {
     @AppStorage("isTrueNorthOn") var isTrueNorthOn = false
     
     @State private var compass = compassManager()
-    @Bindable var appState = AppState()
+    @Bindable var appState = as1()
 
     var body: some View {
         VStack{
