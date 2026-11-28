@@ -82,7 +82,7 @@ struct decodedResult: View {
             
         }
         .padding(20)
-        .frame(width: 375, height: 420)
+        .frame(width: 375, height: 450)
         .background(Color(.secondarySystemGroupedBackground))
         .clipShape(RoundedRectangle(cornerRadius: 15, style: .continuous))
         .shadow(radius: 15)
@@ -103,9 +103,10 @@ struct searchBarUI: View {
         NavigationStack{
                     VStack{
                         Text(result)
+                            .dynamicTypeSize(.medium)
                     }
                     .padding()
-                    .frame(width: 375, height: 100)
+                    .frame(width: 375, height: 90)
                     .background(Color(.secondarySystemBackground))
                     .clipShape(RoundedRectangle(cornerRadius: 15))
                     .shadow(radius: 10)

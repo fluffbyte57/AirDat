@@ -43,6 +43,7 @@ struct ContentView: View {
 }
 
 struct tips: View {
+    var tip1 = "When flying, periodically check your magnetic reference card to check for any deviations caused by your instruments to make sure you're flying the right way. The difference between true and magnetic heading varies from place to place."
     var body: some View {
         VStack{
 
@@ -50,14 +51,14 @@ struct tips: View {
                 Text("Useful tip:")
                     .multilineTextAlignment(.center)
                     .dynamicTypeSize(.accessibility1)
-                Text("Lorem ipsum whatever whatever Lorem ipsum whatever whatever Lorem ipsum whatever whatever Lorem ipsum whatever whatever Lorem ipsum whatever whatever")
+                Text(verbatim: tip1)
                     .multilineTextAlignment(.center)
-                    .dynamicTypeSize(.xLarge)
+                    .dynamicTypeSize(.large)
             }
             .padding()
             .background(Color(.secondarySystemBackground))
             .clipShape(RoundedRectangle(cornerRadius: 15))
-            .frame(width: 320, height: 200)
+            .frame(width: 350, height: 200)
             .shadow(radius: 25)
         }
         Spacer()
