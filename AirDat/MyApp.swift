@@ -17,6 +17,9 @@ struct mainTabs: View {
             Tab("Settings", systemImage: "gearshape"){
                 appSettings()
             }
+            Tab("Weather", systemImage: "cloud.sun"){
+                WeatherSearchView()
+            }
         }
     }
 }
