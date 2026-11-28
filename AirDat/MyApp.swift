@@ -14,11 +14,11 @@ struct mainTabs: View {
             Tab("Runways", systemImage: "road.lanes"){
                 ContentView()
             }
-            Tab("Settings", systemImage: "gearshape"){
-                appSettings()
-            }
             Tab("Weather", systemImage: "cloud.sun"){
                 WeatherSearchView()
+            }
+            Tab("Settings", systemImage: "gearshape"){
+                appSettings()
             }
         }
     }

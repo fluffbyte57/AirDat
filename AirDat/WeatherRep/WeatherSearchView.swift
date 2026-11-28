@@ -13,18 +13,30 @@ struct WeatherSearchView: View{
     }
 }
 
-
+struct decodedResult: View {
+    var body: some View {
+        VStack{
+            Text("Hello world")
+        }
+    }
+}
 
 struct searchBarUI: View {
     @State private var searchText = ""
-    @State private var result = "Search an Airport"
+    @AppStorage("ICAOsearchResult") var result = "Search an Airport"
     
     var body: some View {
         NavigationStack{
-            ScrollView{
-                Text(result)
+                    VStack{
+                        Text(result)
+                    }
                     .padding()
-            }
+                    .frame(width: 350, height: 100)
+                    .background(Color(.secondarySystemBackground))
+                    .clipShape(RoundedRectangle(cornerRadius: 15))
+                    .shadow(radius: 15)
+            decodedResult()
+            Spacer()
             .searchable(text: $searchText, prompt: "ICAO code (KMIA)")
             .onSubmit(of: .search){
                 Task{
@@ -53,6 +65,7 @@ struct searchBarUI: View {
 struct titleBar: View {
     var body: some View {
         Text("Airport Weather")
+            .padding(.top)
             .dynamicTypeSize(.accessibility3)
             .bold()
             .multilineTextAlignment(.center)
