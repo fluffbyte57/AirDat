@@ -144,9 +144,9 @@ struct topView: View {
         HStack(spacing: 75){
             
             
-            Text("AirDat")
+            Text("Runway Simulator")
                 .multilineTextAlignment(.center)
-                .dynamicTypeSize(.accessibility4)
+                .dynamicTypeSize(.accessibility3)
                 .padding(.top)
                 .font(.headline)
             ///Button(action: {showingSettings = true}){

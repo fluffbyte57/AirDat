@@ -40,54 +40,53 @@ struct decodedResult: View {
     let metar: decodedMETAR
     
     var body: some View {
-
         VStack(alignment: .leading, spacing: 20){
-                    HStack{
-                        Image(systemName: "airplane")
-                        Text("Airport: \(metar.station)")
-                        Spacer()
-                    }
-                    HStack{
-                        Image(systemName: "clock")
-                        Text("Time: \(metar.time)")
-                    }
-                    HStack{
-                        Image(systemName: "wind")
-                        Text("Winds: \(metar.wind)")
-                    }
-                    HStack{
-                        Image(systemName: "eye")
-                        Text("Visibility: \(metar.visibility)")
-                    }
-                    HStack{
-                        Image(systemName: "cloud.sun")
-                        Text("Weather: \(metar.weather)")
-                    }
-                    HStack{
-                        Image(systemName: "cloud")
-                        Text("Clouds: \(metar.clouds)")
-                    }
-                    HStack{
-                        Image(systemName: "thermometer")
-                        Text("Temperature: \(metar.temperature)")
-                    }
-                    HStack{
-                        Image(systemName: "barometer")
-                        Text("Altimeter: \(metar.altimeter)")
-                    }
-
-                    HStack{
-                        Image(systemName: "info.circle")
-                        Text("Remarks: \(metar.remarks)")
-                    }
-                    
+                HStack{
+                    Image(systemName: "airplane")
+                    Text("Airport: \(metar.station)")
+                    Spacer()
                 }
-                .padding(20)
-                .frame(width: 350, height: 420)
-                .background(Color(.secondarySystemGroupedBackground))
-                .clipShape(RoundedRectangle(cornerRadius: 15, style: .continuous))
-                .shadow(radius: 15)
-                ///.padding(10)
+                HStack{
+                    Image(systemName: "clock")
+                    Text("Time: \(metar.time)")
+                }
+                HStack{
+                    Image(systemName: "wind")
+                    Text("Winds: \(metar.wind)")
+                }
+                HStack{
+                    Image(systemName: "eye")
+                    Text("Visibility: \(metar.visibility)")
+                }
+                HStack{
+                    Image(systemName: "cloud.sun")
+                    Text("Weather: \(metar.weather)")
+                }
+                HStack{
+                    Image(systemName: "cloud")
+                    Text("Clouds: \(metar.clouds)")
+                }
+                HStack{
+                    Image(systemName: "thermometer")
+                    Text("Temperature: \(metar.temperature)")
+                }
+                HStack{
+                    Image(systemName: "barometer")
+                    Text("Altimeter: \(metar.altimeter)")
+                }
+
+                HStack{
+                    Image(systemName: "info.circle")
+                    Text("Remarks: \(metar.remarks)")
+                }
+            
+        }
+        .padding(20)
+        .frame(width: 375, height: 420)
+        .background(Color(.secondarySystemGroupedBackground))
+        .clipShape(RoundedRectangle(cornerRadius: 15, style: .continuous))
+        .shadow(radius: 15)
+            ///.padding(10)
     }
 }
 
@@ -105,7 +104,8 @@ struct searchBarUI: View {
                     VStack{
                         Text(result)
                     }
-                    .frame(width: 350, height: 100)
+                    .padding()
+                    .frame(width: 375, height: 100)
                     .background(Color(.secondarySystemBackground))
                     .clipShape(RoundedRectangle(cornerRadius: 15))
                     .shadow(radius: 10)
