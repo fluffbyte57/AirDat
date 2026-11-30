@@ -36,14 +36,14 @@ class compassManager: NSObject, CLLocationManagerDelegate{
         return String(format: "%03d", rounded)
     }
     //converts magnetic heading into rwy num by divving by 10 and rounding
-    var rwyHeading: String{
+    var rwyHeading: Int{
         var rwy = Int((magneticHeading / 10.0).rounded())
         
         if rwy == 0 || rwy == 36 {
             rwy = 36
         }
         
-        return String(format: "%02d", rwy)
+        return rwy
     }
     
     func locationManager(_ manager: CLLocationManager, didUpdateHeading NewHeading: CLHeading) {

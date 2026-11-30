@@ -71,11 +71,22 @@ struct rwyHeadings: View {
     
     @AppStorage("isHapticsOn") var isHapticsOn = true
     @AppStorage("isTrueNorthOn") var isTrueNorthOn = false
+    @AppStorage("isOppositeRunwayOn") var isOPPrwyOn = true
     
     @State private var compass = compassManager()
     @Bindable var appState = as1()
-
+    
+    var oppositeRWYnum: Int{
+        if compass.rwyHeading > 18{
+            return compass.rwyHeading - 18
+        }else{
+            return compass.rwyHeading + 18
+        }
+    }
+    
+    
     var body: some View {
+        
         VStack{
             VStack{
                 ///Image(systemName: "safari")
@@ -112,20 +123,31 @@ struct rwyHeadings: View {
             }else if isDarkmode == true{
                 Image("RunwayVectorPNG")
                     .resizable()
-                    .frame(width: 300, height: 250)
+                    .frame(width: 250, height: 200)
                     .shadow(radius: 5)
                     .colorInvert()
             }
             VStack{
-                Text("Runway number:")
+                Text("Current Runway:")
                     .multilineTextAlignment(.center)
-                    .font(.title)
+                    .dynamicTypeSize(.accessibility1)
                     .bold()
-                Text(compass.rwyHeading)
+                Text(String(format: "%02d", compass.rwyHeading))
                     .foregroundStyle(.yellow)
                     .shadow(radius: 1)
                     .dynamicTypeSize(.accessibility3)
-                    .padding(.bottom)
+                    //.padding(.bottom)
+                if isOPPrwyOn == true{
+                    Text("Opposite Runway:")
+                        .multilineTextAlignment(.center)
+                        .dynamicTypeSize(.accessibility1)
+                        .bold()
+                    Text(String(format: "%02d", oppositeRWYnum))
+                        .foregroundStyle(.red)
+                        .shadow(radius: 1)
+                        .dynamicTypeSize(.accessibility3)
+                        .padding(.bottom)
+                }
             }
         }
         .padding()
