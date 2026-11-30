@@ -118,7 +118,7 @@ struct rwyHeadings: View {
             if isDarkmode == false{
                 Image("RunwayVectorPNG")
                     .resizable()
-                    .frame(width: 300, height: 250)
+                    .frame(width: 250, height: 200)
                     .shadow(radius: 5)
             }else if isDarkmode == true{
                 Image("RunwayVectorPNG")
