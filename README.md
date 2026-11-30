@@ -1,10 +1,16 @@
-This is an iOS-targeted app (possibly may work on iPadOS but that hasn't been tested) that I made / am actively working on that allows pilots to get a rough idea of runways, difference between magnetic and true headings in their area, get weather data (or the METAR) for their local airport and airport location
+# *AirDat*
 
-Features I'm working on: 
+This is an iOS-targeted app (possibly may work on iPadOS but that hasn't been tested) that I made / am actively working on that allows pilots to get a rough idea of runways, difference between magnetic and true headings in their area, get weather data (or the METAR) for their local airport and airport location.
+
+⚠️ **WARNING** ⚠️
+This project should _**NOT**_ be used as official navigational reference. It is highly susceptible to magnetic interference and unexpected errors that have not come up in non-in-aircraft testing. Always use officially provided navigational tools when in an aircraft.
+
+✅ **Available features** ✅
 - [x] simulate RWY headings
 - [x] Grab METAR via search (hopefully thru an API)
 - [x] METAR decoding function via old system from my METAR-Decoder project
-- [ ] Get Airport Location?
-<img width="220" height="478" alt="IMG_2014" src="https://github.com/user-attachments/assets/cb76c91a-7453-45c3-9a16-53762a041b05" />
-<img width="220" height="478" alt="IMG_2015" src="https://github.com/user-attachments/assets/f2147f9b-27eb-4601-8995-08920a1813de" />
-<img width="220" height="478" alt="IMG_2016" src="https://github.com/user-attachments/assets/fd78c2af-ff2c-48d3-a584-4d7c41179f59" />
+
+<img width="220" height="478" alt="IMG_2042" src="https://github.com/user-attachments/assets/8c27ee02-0e85-4447-9833-c74807df9b4f" />
+<img width="220" height="478" alt="IMG_2043" src="https://github.com/user-attachments/assets/1fbc0d01-d7c4-4dc1-9b12-e96628d08c65" />
+<img width="220" height="478" alt="IMG_2044" src="https://github.com/user-attachments/assets/7704e2f6-af4f-4b3f-b9e2-971c6f629cb2" />
+
